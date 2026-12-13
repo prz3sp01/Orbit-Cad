@@ -35,3 +35,24 @@ Lines starting with `#` and blank lines are ignored. Reload changes live with `s
 Compile from source:
 ```bash
 gcc -O2 -Wall -Wextra orbit_cad.c -o orbit_cad $(pkg-config --cflags --libs libevdev)
+Install binary (~/.local/bin/orbit_cad), default config (~/.config/orbit_cad.conf), and systemd --user service (~/.config/systemd/user/orbit-cad.service):
+Bash
+
+./orbit_cad --install
+
+Service management and uninstall:
+Bash
+
+systemctl --user status orbit-cad.service
+systemctl --user start orbit-cad.service
+systemctl --user stop orbit-cad.service
+systemctl --user reload orbit-cad.service
+~/.local/bin/orbit_cad --uninstall
+
+📄 License & Credits
+
+    License: MIT License
+
+    Copyright: (c) 2026 Karol "prz3sp01" Przespolewski
+
+    Contact: karol@przespol.eu
