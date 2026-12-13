@@ -1,6 +1,8 @@
 # Orbit-Cad
 A background daemon written in pure C using `libevdev` and `uinput` for Linux. Designed to turn a trackball (built around the **Kensington Orbit** / Eagle Trackball and compatible with other `evdev` trackballs) into a 3D CAD navigation controller for tools like **FreeCAD** and **ForemkaCAD**, paired with a standard mouse.
 
+<img width="2040" height="1530" alt="20261213_162751" src="https://github.com/user-attachments/assets/cc9469c3-0eb8-48f5-bb98-bfbb4d01339f" />
+
 ## 🚀 Key Features
 - **3D Orbit on Ball Movement:** Moving the trackball without holding buttons emulates holding `BTN_LEFT` for smooth 3D view rotation.
 - **Two-Stage Orbit Timer:** Pairs `idle_release_ms` with a configurable `slow_window_ms` hold window so slow or intermittent ball movement does not chop or drop orbit mid-turn.
