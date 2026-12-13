@@ -39,7 +39,7 @@ Install binary (~/.local/bin/orbit_cad), default config (~/.config/orbit_cad.con
 
 ./orbit_cad --install
 ```
-## Service management and uninstall:
+Service management and uninstall:
 ```bash
 systemctl --user status orbit-cad.service
 systemctl --user start orbit-cad.service
